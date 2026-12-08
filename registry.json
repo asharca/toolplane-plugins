@@ -1,4 +1,7 @@
 {
   "schemaVersion": 3,
-  "plugins": [{ "id": "ocrplane-cli", "path": "plugins/ocrplane-cli" }]
+  "plugins": [
+    { "id": "ocrplane-cli", "path": "plugins/ocrplane-cli" },
+    { "id": "modalplane-cli", "path": "plugins/modalplane-cli" }
+  ]
 }
