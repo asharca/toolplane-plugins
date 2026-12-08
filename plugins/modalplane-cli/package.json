@@ -1,0 +1,24 @@
+{
+  "name": "@toolplane/modalplane-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "通过零依赖 ModalPlane CLI 技能完成文本、文档（MinerU）、图像、音频与视频多模态理解与生成任务。",
+  "keywords": ["pi-package", "multimodal", "ocr", "audio", "video", "image"],
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  },
+  "toolplane": {
+    "env": [
+      { "name": "MODALPLANE_BASE_URL", "required": true, "secret": false, "kind": "url" },
+      { "name": "MODALPLANE_API_KEY", "required": true, "secret": true }
+    ],
+    "httpProxies": [
+      {
+        "key": "modalplane",
+        "baseUrlEnv": "MODALPLANE_BASE_URL",
+        "auth": { "type": "bearer", "secretEnv": "MODALPLANE_API_KEY" }
+      }
+    ]
+  }
+}

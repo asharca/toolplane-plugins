@@ -1,0 +1,5 @@
+{
+  "name": "ModalPlane CLI",
+  "summary": "通过内置零依赖 Node.js CLI 技能完成 ModalPlane 统一多模态内容理解与生成（文档解析、图像、音频、视频、文本）。",
+  "tags": ["multimodal", "ocr", "audio", "video", "image", "developer-tools"]
+}
